@@ -1197,3 +1197,4 @@ timestamp_utc,machine_id,hostname,os,cpu_avg,cpu_max,core_max,cpu_temp_avg,cpu_t
 2026-12-06T15:10:12Z,pc-918fb2823f,DESKTOP-VFT8BSO,windows,0.3,0.5,3.7,,,6.7,0.0,31.0,WS-A-PC01-W,Lab1
 2026-12-06T15:20:57Z,pc-918fb2823f,DESKTOP-VFT8BSO,windows,0.4,0.9,9.2,,,6.7,0.0,31.0,WS-A-PC01-W,Lab1
 2026-12-06T15:31:41Z,pc-918fb2823f,DESKTOP-VFT8BSO,windows,0.3,0.4,3.0,,,6.7,0.0,31.0,WS-A-PC01-W,Lab1
+2026-12-06T15:42:26Z,pc-918fb2823f,DESKTOP-VFT8BSO,windows,0.3,0.3,3.6,,,6.7,0.0,31.0,WS-A-PC01-W,Lab1
