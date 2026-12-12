@@ -2454,3 +2454,4 @@ timestamp_utc,machine_id,hostname,os,cpu_avg,cpu_max,core_max,cpu_temp_avg,cpu_t
 2026-12-12T07:20:38Z,pc-7b1608b8a4,alejo,linux,1.5,4.2,21.6,54.0,67.8,19.2,0.3,52.0,AlejoWS,Other
 2026-12-12T07:30:49Z,pc-7b1608b8a4,alejo,linux,0.9,1.2,5.7,51.7,53.8,18.9,0.6,51.0,AlejoWS,Other
 2026-12-12T07:40:59Z,pc-7b1608b8a4,alejo,linux,0.8,1.1,5.1,51.6,55.5,19.1,0.6,51.0,AlejoWS,Other
+2026-12-12T07:51:10Z,pc-7b1608b8a4,alejo,linux,0.8,0.9,4.7,51.4,52.5,18.7,0.3,50.0,AlejoWS,Other
