@@ -1939,3 +1939,4 @@ timestamp_utc,machine_id,hostname,os,cpu_avg,cpu_max,core_max,cpu_temp_avg,cpu_t
 2026-12-12T04:26:01Z,pc-918fb2823f,DESKTOP-VFT8BSO,windows,0.5,0.5,7.4,,,7.7,0.0,35.0,WS-A-PC01-W,Lab1
 2026-12-12T04:36:47Z,pc-918fb2823f,DESKTOP-VFT8BSO,windows,0.5,0.5,7.9,,,7.7,0.0,35.0,WS-A-PC01-W,Lab1
 2026-12-12T04:47:33Z,pc-918fb2823f,DESKTOP-VFT8BSO,windows,0.5,0.6,7.6,,,7.7,0.0,34.0,WS-A-PC01-W,Lab1
+2026-12-12T04:58:18Z,pc-918fb2823f,DESKTOP-VFT8BSO,windows,0.5,0.6,7.5,,,7.7,0.0,33.0,WS-A-PC01-W,Lab1
