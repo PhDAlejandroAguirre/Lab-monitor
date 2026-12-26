@@ -1,5 +1,4 @@
 timestamp_utc,machine_id,hostname,os,cpu_avg,cpu_max,core_max,cpu_temp_avg,cpu_temp_max,ram_pct,gpu_util_avg,gpu_temp_max,display_name,lab
-2026-12-06T11:34:23Z,pc-7b1608b8a4,alejo,linux,2.2,2.4,13.3,56.6,59.9,22.0,6.5,55.0,AlejoWS,Other
 2026-12-06T11:44:35Z,pc-7b1608b8a4,alejo,linux,2.4,2.6,13.2,56.6,60.0,21.9,5.8,55.0,AlejoWS,Other
 2026-12-06T11:54:47Z,pc-7b1608b8a4,alejo,linux,2.3,2.5,14.4,56.6,60.2,22.3,4.7,54.0,AlejoWS,Other
 2026-12-06T12:05:00Z,pc-7b1608b8a4,alejo,linux,2.5,4.8,17.6,57.4,61.8,22.3,4.6,55.0,AlejoWS,Other
@@ -2820,3 +2819,4 @@ timestamp_utc,machine_id,hostname,os,cpu_avg,cpu_max,core_max,cpu_temp_avg,cpu_t
 2026-12-26T11:06:36Z,pc-7b1608b8a4,alejo,linux,0.4,0.5,2.8,49.7,61.8,10.2,0.0,48.0,AlejoWS,Other
 2026-12-26T11:16:49Z,pc-7b1608b8a4,alejo,linux,0.4,0.7,2.3,47.9,48.9,9.6,0.0,48.0,AlejoWS,Other
 2026-12-26T11:27:02Z,pc-7b1608b8a4,alejo,linux,0.3,0.4,2.1,48.1,53.5,9.5,0.0,47.0,AlejoWS,Other
+2026-12-26T11:37:15Z,pc-7b1608b8a4,alejo,linux,0.3,0.6,2.9,47.4,48.8,9.5,0.0,47.0,AlejoWS,Other
