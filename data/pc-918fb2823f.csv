@@ -1,5 +1,4 @@
 timestamp_utc,machine_id,hostname,os,cpu_avg,cpu_max,core_max,cpu_temp_avg,cpu_temp_max,ram_pct,gpu_util_avg,gpu_temp_max,display_name,lab
-2026-12-06T11:56:44Z,pc-918fb2823f,DESKTOP-VFT8BSO,windows,0.3,0.3,3.6,,,6.6,0.0,31.0,WS-A-PC01-W,Lab1
 2026-12-06T12:07:29Z,pc-918fb2823f,DESKTOP-VFT8BSO,windows,0.3,0.3,3.5,,,6.6,0.0,31.0,WS-A-PC01-W,Lab1
 2026-12-06T12:18:14Z,pc-918fb2823f,DESKTOP-VFT8BSO,windows,0.3,0.3,3.8,,,6.6,0.0,31.0,WS-A-PC01-W,Lab1
 2026-12-06T12:28:59Z,pc-918fb2823f,DESKTOP-VFT8BSO,windows,0.3,0.3,3.4,,,6.6,0.0,31.0,WS-A-PC01-W,Lab1
@@ -2675,3 +2674,4 @@ timestamp_utc,machine_id,hostname,os,cpu_avg,cpu_max,core_max,cpu_temp_avg,cpu_t
 2026-12-26T11:31:41Z,pc-918fb2823f,DESKTOP-VFT8BSO,windows,0.3,0.4,3.0,,,8.3,0.0,35.0,WS-A-PC01-W,Lab1
 2026-12-26T11:42:26Z,pc-918fb2823f,DESKTOP-VFT8BSO,windows,0.3,0.3,3.8,,,8.3,0.0,35.0,WS-A-PC01-W,Lab1
 2026-12-26T11:53:11Z,pc-918fb2823f,DESKTOP-VFT8BSO,windows,0.3,0.4,2.8,,,8.3,0.0,35.0,WS-A-PC01-W,Lab1
+2026-12-26T12:03:57Z,pc-918fb2823f,DESKTOP-VFT8BSO,windows,0.3,0.3,3.5,,,8.3,0.0,35.0,WS-A-PC01-W,Lab1
